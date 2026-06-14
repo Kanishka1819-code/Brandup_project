@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://toolnova.ai/sitemap.xml
+
+Disallow: /admin
+Disallow: /dashboard
+Disallow: /api/

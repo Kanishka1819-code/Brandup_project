@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "name": "Kanishka",
+      "email": "you@example.com",
+      "avatar": "https://lh3.googleusercontent.com/a/default-user=s96-c",
+      "provider": "google",
+      "providerId": "google_108273948293027",
+      "isEmailVerified": true,
+      "_id": "842ec7252c8b9de90d1b193c",
+      "createdAt": "2026-06-14T10:59:13.425Z",
+      "updatedAt": "2026-06-14T11:31:03.175Z",
+      "lastLoginAt": "2026-06-14T11:31:03.174Z"
+    },
+    {
+      "name": "Kanishka",
+      "email": "kanishkadwivedi.jim.mca.2024@gmail.com",
+      "avatar": "https://lh3.googleusercontent.com/a/default-user=s96-c",
+      "provider": "google",
+      "providerId": "google_3xvu0k1fk",
+      "isEmailVerified": true,
+      "_id": "04a1514186d6e8a656c88a36",
+      "createdAt": "2026-06-14T11:29:17.280Z",
+      "updatedAt": "2026-06-14T11:29:17.290Z",
+      "lastLoginAt": "2026-06-14T11:29:17.289Z"
+    }
+  ],
+  "activities": [],
+  "feedbacks": [],
+  "newsletters": []
+}

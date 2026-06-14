@@ -1,0 +1,19 @@
+{
+  "name": "ToolNova AI",
+  "short_name": "ToolNova",
+  "description": "Privacy First. Powerful Tools. Unlimited Productivity.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563EB",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ],
+  "categories": ["productivity", "utilities"],
+  "lang": "en-US"
+}
