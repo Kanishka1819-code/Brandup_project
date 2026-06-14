@@ -198,7 +198,7 @@ const Footer = () => {
                 {item}
               </Link>
             ))}
-            <span style={{ fontSize: '12px', color: 'var(--text-muted)', background: 'rgba(16,185,129,0.1)', color: '#10B981', padding: '3px 8px', borderRadius: '4px', fontWeight: 600 }}>
+            <span style={{ fontSize: '12px', background: 'rgba(16,185,129,0.1)', color: '#10B981', padding: '3px 8px', borderRadius: '4px', fontWeight: 600 }}>
               🔒 100% Secure
             </span>
           </div>
